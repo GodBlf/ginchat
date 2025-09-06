@@ -1,0 +1,16 @@
+2025-09-06T17:54:08.482+0800	INFO	test/gorm_test.go:19	This is an info message
+2025-09-06T17:56:52.902+0800	INFO	gorm_test/gorm_test.go:28	数据库连接成功
+2025-09-06T17:56:52.967+0800	INFO	gorm_test/gorm_test.go:47	插入用户成功	{"插入的记录数": 0}
+2025-09-06T18:00:00.313+0800	INFO	gorm_test/gorm_test.go:28	数据库连接成功
+2025-09-06T18:00:00.383+0800	INFO	gorm_test/gorm_test.go:38	自动迁移成功
+2025-09-06T18:00:37.529+0800	INFO	gorm_test/gorm_test.go:28	数据库连接成功
+2025-09-06T18:00:37.588+0800	INFO	gorm_test/gorm_test.go:38	自动迁移成功
+2025-09-06T18:01:19.411+0800	INFO	gorm_test/gorm_test.go:28	数据库连接成功
+2025-09-06T18:01:19.521+0800	INFO	gorm_test/gorm_test.go:38	自动迁移成功
+2025-09-06T18:01:20.407+0800	INFO	gorm_test/gorm_test.go:28	数据库连接成功
+2025-09-06T18:01:20.469+0800	INFO	gorm_test/gorm_test.go:38	自动迁移成功
+2025-09-06T18:04:38.946+0800	INFO	gorm_test/gorm_test.go:28	数据库连接成功
+2025-09-06T18:04:38.995+0800	INFO	gorm_test/gorm_test.go:38	自动迁移成功
+2025-09-06T18:05:32.471+0800	INFO	gorm_test/gorm_test.go:28	数据库连接成功
+2025-09-06T18:05:32.519+0800	INFO	gorm_test/gorm_test.go:38	自动迁移成功
+2025-09-06T18:05:59.699+0800	INFO	gorm_test/gorm_test.go:28	数据库连接成功
